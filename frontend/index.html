@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SAATHI | Making Information Simple</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+
+        <div class="logo">
+            SAATHI<span>.</span>
+        </div>
+
+        <div class="nav-links">
+            <a href="#home">Home</a>
+            <a href="#features">Features</a>
+            <a href="#about">About</a>
+        </div>
+
+        <button class="nav-button" onclick="openAssistant()">
+            Ask SAATHI
+        </button>
+
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+
+        <div class="hero-content">
+
+            <div class="badge">
+                ✨ Your AI-powered information companion
+            </div>
+
+            <h1>
+                Government information,
+                <span>made simple.</span>
+            </h1>
+
+            <p>
+                SAATHI helps you understand government schemes,
+                documents and public information in simple language.
+            </p>
+
+            <div class="hero-buttons">
+
+                <button class="primary-btn" onclick="findScheme()">
+                    🔍 Find a Scheme
+                </button>
+
+                <button class="secondary-btn" onclick="openAssistant()">
+                    🤖 Ask SAATHI
+                </button>
+
+            </div>
+
+        </div>
+
+        <div class="hero-card">
+
+            <div class="card-header">
+                <div class="ai-icon">✦</div>
+
+                <div>
+                    <h3>Ask SAATHI</h3>
+                    <p>Your questions, simplified.</p>
+                </div>
+            </div>
+
+            <div class="question">
+                "I am a college student. What scholarships might I be eligible for?"
+            </div>
+
+            <div class="answer">
+
+                <div class="answer-title">
+                    ✨ SAATHI says
+                </div>
+
+                <p>
+                    I can help you understand scholarships based on your education,
+                    location and eligibility.
+                </p>
+
+                <button onclick="openAssistant()">
+                    Continue →
+                </button>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- Features -->
+    <section class="features" id="features">
+
+        <div class="section-heading">
+
+            <p class="small-heading">
+                WHAT CAN SAATHI DO?
+            </p>
+
+            <h2>
+                Everything you need,
+                <span>in one place.</span>
+            </h2>
+
+        </div>
+
+        <div class="feature-grid">
+
+            <div class="feature-card">
+
+                <div class="feature-icon">🔍</div>
+
+                <h3>Find a Scheme</h3>
+
+                <p>
+                    Discover government schemes that may be relevant to your situation.
+                </p>
+
+                <button onclick="findScheme()">
+                    Explore →
+                </button>
+
+            </div>
+
+            <div class="feature-card">
+
+                <div class="feature-icon">🤖</div>
+
+                <h3>Ask SAATHI</h3>
+
+                <p>
+                    Ask questions in your own words and get easy-to-understand answers.
+                </p>
+
+                <button onclick="openAssistant()">
+                    Ask a question →
+                </button>
+
+            </div>
+
+            <div class="feature-card">
+
+                <div class="feature-icon">📄</div>
+
+                <h3>Explain a Document</h3>
+
+                <p>
+                    Understand complicated government documents in simpler language.
+                </p>
+
+                <button onclick="documentHelp()">
+                    Learn more →
+                </button>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- About -->
+    <section class="about" id="about">
+
+        <div class="about-content">
+
+            <p class="small-heading">
+                WHY SAATHI?
+            </p>
+
+            <h2>
+                Information should be
+                <span>accessible to everyone.</span>
+            </h2>
+
+            <p>
+                Government information can sometimes be difficult to understand,
+                especially when it is spread across different websites and written
+                in complicated language.
+            </p>
+
+            <p>
+                SAATHI aims to make that information easier to understand using AI.
+            </p>
+
+        </div>
+
+    </section>
+
+    <!-- Footer -->
+    <footer>
+
+        <div class="logo">
+            SAATHI<span>.</span>
+        </div>
+
+        <p>
+            Built with technology for people.
+        </p>
+
+        <p class="footer-note">
+            © 2026 SAATHI
+        </p>
+
+    </footer>
+
+    <!-- Chat Section -->
+    <div id="chat-container" style="max-width:800px;margin:40px auto;padding:20px;">
+
+        <h2>🤖 Chat with SAATHI</h2>
+
+        <div id="chat-box"
+             style="height:400px;border:1px solid #ccc;padding:15px;overflow-y:auto;margin-bottom:10px;background:#fff;">
+        </div>
+
+        <input
+            type="file"
+            id="document-upload"
+            accept=".txt,.pdf,.doc,.docx"
+        >
+
+        <br><br>
+
+        <input
+            type="text"
+            id="user-input"
+            placeholder="Type your question..."
+            style="width:75%;padding:10px;"
+        >
+
+        <button onclick="sendMessage()" style="padding:10px 20px;">
+            Send
+        </button>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
